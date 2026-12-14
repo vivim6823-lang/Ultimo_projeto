@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#151515">
+  <meta name="description" content="CineMax — descubra filmes, consulte sessões e reserve seu próximo momento no cinema.">
+  <title>CineMax — Cinema, do seu jeito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#inicio" aria-label="CineMax — início">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M7 8.5 18 2l11 6.5v13L18 28 7 21.5v-13Z" stroke="currentColor" stroke-width="1.5"/>
+          <path d="m7.5 9 10.5 6 10.5-6M18 15v12.5M11.5 5.8l11 6.4" stroke="currentColor" stroke-width="1.2"/>
+          <path d="m15.2 12.2 7.1 4.1-7.1 4.1v-8.2Z" fill="currentColor"/>
+        </svg>
+        <span class="brand-word">CINE<span>MAX</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a class="active" href="#inicio">Início</a>
+        <a href="#filmes">Filmes</a>
+        <a href="#reservas" data-dialog="reservas">Minhas Reservas</a>
+      </nav>
+      <div class="header-actions">
+        <button class="button button-outline" type="button" data-dialog="entrar">Entrar</button>
+        <button class="button button-gold" type="button" data-dialog="cadastrar">Cadastrar</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="shell">
+        <div class="hero-content">
+          <span class="eyebrow">Uma estreia CineMax</span>
+          <h1 id="hero-title">Duna:<br>Parte Dois</h1>
+          <p class="hero-copy">Paul Atreides une forças com Chani e os Fremen enquanto enfrenta escolhas decisivas pelo futuro de Arrakis.</p>
+          <div class="movie-facts" aria-label="Informações do filme">
+            <span>Ficção científica</span><span class="separator"></span><span>2h 46min</span><span class="separator"></span><span class="rating">14</span><span>anos</span>
+          </div>
+          <div class="hero-actions">
+            <button class="button button-gold" type="button" data-movie="Duna: Parte Dois" data-action="sessions">
+              Ver sessões
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="button button-quiet" type="button" data-movie="Duna: Parte Dois" data-action="details">Saiba mais</button>
+          </div>
+          <div class="hero-note">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m10 2 2.2 5.2 5.6.4-4.3 3.6 1.4 5.4-4.9-3-4.9 3 1.4-5.4L2.2 7.6l5.6-.4L10 2Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+            <span>Uma experiência imersiva em salas selecionadas</span>
+          </div>
+        </div>
+        <div class="hero-index"><span>01</span> &nbsp;—&nbsp; 04</div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Vantagens CineMax">
+      <div class="shell benefit-row">
+        <div class="benefit">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 4.5 6v5.3c0 4.4 3.2 8.3 7.5 9.7 4.3-1.4 7.5-5.3 7.5-9.7V6L12 3Z" stroke="currentColor" stroke-width="1.4"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Escolha seu assento com facilidade</span>
+        </div>
+        <div class="benefit">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16v13H4zM8 4v6m8-6v6M4 11h16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Consulte sessões e horários</span>
+        </div>
+        <div class="benefit">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-8-4.4-8-10a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.6-8 10-8 10Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+          <span>Adicione seu combo ao pedido</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="now-showing shell" id="filmes" aria-labelledby="films-title">
+      <div class="section-top">
+        <div>
+          <span class="section-kicker">Escolha sua próxima história</span>
+          <h2 class="section-title" id="films-title">Filmes em cartaz</h2>
+          <p class="section-description">Os filmes que estão fazendo todo mundo falar. Escolha o seu e aproveite.</p>
+        </div>
+        <div class="tools">
+          <label class="search-box">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.7" cy="8.7" r="5.7" stroke="currentColor" stroke-width="1.4"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <input id="movie-search" type="search" placeholder="Buscar filme..." aria-label="Buscar filme">
+          </label>
+          <select class="filter-select" id="genre-select" aria-label="Filtrar por gênero">
+            <option value="all">Todos os gêneros</option>
+            <option value="Drama">Drama</option>
+            <option value="Ficção científica">Ficção científica</option>
+            <option value="Aventura">Aventura</option>
+            <option value="Suspense">Suspense</option>
+            <option value="Animação">Animação</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-chips" aria-label="Filtrar por gênero">
+        <button class="chip selected" type="button" data-genre="all" aria-pressed="true">Todos</button>
+        <button class="chip" type="button" data-genre="Drama" aria-pressed="false">Drama</button>
+        <button class="chip" type="button" data-genre="Ficção científica" aria-pressed="false">Ficção científica</button>
+        <button class="chip" type="button" data-genre="Aventura" aria-pressed="false">Aventura</button>
+        <button class="chip" type="button" data-genre="Suspense" aria-pressed="false">Suspense</button>
+        <button class="chip" type="button" data-genre="Animação" aria-pressed="false">Animação</button>
+      </div>
+      <div class="movie-grid" id="movie-grid">
+        <article class="movie-card" data-title="Duna: Parte Dois" data-genre="Ficção científica">
+          <div class="poster">
+            <img src="imagem/59b99e4ad4824d212f74f14dc93b787fb565dcf8d1e58918b43e380dbd015182._UR2000,3000_.jpg" alt="Imagem ilustrativa de um planeta distante para Duna: Parte Dois" loading="lazy">
+            <span class="poster-tag">Estreia</span><span class="poster-label">Uma jornada sem limites</span>
+          </div>
+          <div class="movie-info">
+            <div class="movie-heading"><div><h3 class="movie-title">Duna: Parte Dois</h3><div class="movie-genre">Ficção científica</div></div></div>
+            <div class="movie-meta"><span>2h 46min</span><span class="separator"></span><span>Aventura</span><span class="rating">14</span></div>
+            <button class="detail-button" type="button" data-movie="Duna: Parte Dois" data-action="details">Ver detalhes <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </article>
+        <article class="movie-card" data-title="Interestelar" data-genre="Ficção científica">
+          <div class="poster">
+            <img src="imagem/Interstellar_Filme.png" alt="Imagem ilustrativa da Terra vista do espaço para Interestelar" loading="lazy">
+            <span class="poster-label">Uma jornada entre estrelas</span>
+          </div>
+          <div class="movie-info">
+            <div class="movie-heading"><div><h3 class="movie-title">Interestelar</h3><div class="movie-genre">Ficção científica</div></div></div>
+            <div class="movie-meta"><span>2h 49min</span><span class="separator"></span><span>Aventura</span><span class="rating">10</span></div>
+            <button class="detail-button" type="button" data-movie="Interestelar" data-action="details">Ver detalhes <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </article>
+        <article class="movie-card" data-title="Oppenheimer" data-genre="Drama">
+          <div class="poster">
+            <img src="imagem/MV5BOGRmMDc3ZWYtNTJlYS00ZDdhLWI4OTgtNDIxNWI5YTMxNzdkXkEyXkFqcGc@._V1_.jpg" loading="lazy">
+            <span class="poster-tag">Em destaque</span><span class="poster-label">Uma decisão que mudou a história</span>
+          </div>
+          <div class="movie-info">
+            <div class="movie-heading"><div><h3 class="movie-title">Oppenheimer</h3><div class="movie-genre">Drama histórico</div></div></div>
+            <div class="movie-meta"><span>3h 00min</span><span class="separator"></span><span>Drama</span><span class="rating">16</span></div>
+            <button class="detail-button" type="button" data-movie="Oppenheimer" data-action="details">Ver detalhes <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </article>
+        <article class="movie-card" data-title="Divertida Mente 2" data-genre="Animação">
+          <div class="poster">
+            <img src="imagem/images.jpg" alt="Imagem ilustrativa de uma sala de cinema para Divertida Mente 2" loading="lazy">
+            <span class="poster-label">Toda emoção tem seu lugar</span>
+          </div>
+          <div class="movie-info">
+            <div class="movie-heading"><div><h3 class="movie-title">Divertida Mente 2</h3><div class="movie-genre">Animação</div></div></div>
+            <div class="movie-meta"><span>1h 36min</span><span class="separator"></span><span>Família</span><span class="rating">Livre</span></div>
+            <button class="detail-button" type="button" data-movie="Divertida Mente 2" data-action="details">Ver detalhes <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </article>
+      </div>
+      <div class="empty-state" id="empty-state" role="status">Não encontramos filmes com esse nome ou gênero. Tente outra busca.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="reservas">
+    <div class="shell">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="#inicio" aria-label="CineMax — voltar ao início">
+            <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M7 8.5 18 2l11 6.5v13L18 28 7 21.5v-13Z" stroke="currentColor" stroke-width="1.5"/><path d="m7.5 9 10.5 6 10.5-6M18 15v12.5" stroke="currentColor" stroke-width="1.2"/><path d="m15.2 12.2 7.1 4.1-7.1 4.1v-8.2Z" fill="currentColor"/></svg>
+            <span class="brand-word">CINE<span>MAX</span></span>
+          </a>
+          <p>Histórias inesquecíveis merecem uma tela à altura. Encontre seu próximo filme e viva o cinema com a CineMax.</p>
+        </div>
+        <div>
+          <h2 class="footer-heading">Navegue</h2>
+          <div class="footer-links"><a href="#inicio">Início</a><a href="#filmes">Filmes em cartaz</a><a href="#reservas" data-dialog="reservas">Minhas reservas</a></div>
+        </div>
+        <div>
+          <h2 class="footer-heading">Fale com a gente</h2>
+          <p class="contact-note">Informações ilustrativas para este protótipo.</p>
+          <div class="footer-links"><a href="mailto:contato@cinemax.exemplo">contato@cinemax.exemplo</a><a href="tel:+551140000000">(11) 4000-0000</a><span>São Paulo, SP — Brasil</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 CineMax. Protótipo demonstrativo.</span><span>Feito para quem ama cinema.</span></div>
+    </div>
+  </footer>
+
+  <div class="dialog-backdrop" id="dialog-backdrop" role="presentation">
+    <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Fechar">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <span class="eyebrow">CineMax</span>
+      <h2 id="dialog-title"></h2>
+      <div id="dialog-content"></div>
+    </section>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
